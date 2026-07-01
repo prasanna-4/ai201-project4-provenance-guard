@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data / logs
+*.sqlite
+*.sqlite3
+*.db
+provenance.db
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

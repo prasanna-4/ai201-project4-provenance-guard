@@ -1,0 +1,106 @@
+{
+  "entries": [
+    {
+      "appeal_reasoning": "I wrote this myself for a class essay. English is my second language so my prose tends to be formal.",
+      "attribution": "likely_ai",
+      "confidence": 0.7293,
+      "content_id": "f133ffaa-ed51-447f-a53c-8cbcc7df5d87",
+      "creator_id": "alice",
+      "details": {
+        "original_attribution": "likely_ai",
+        "original_confidence": 0.7293,
+        "original_status": "classified"
+      },
+      "event_type": "appeal",
+      "id": 4,
+      "llm_score": 0.9,
+      "status": "under_review",
+      "style_score": 0.5509,
+      "timestamp": "2026-07-01T04:19:46.649+00:00"
+    },
+    {
+      "appeal_reasoning": null,
+      "attribution": "uncertain",
+      "confidence": 0.5056,
+      "content_id": "6fea49c1-e0d7-4202-97d6-5f72f083f787",
+      "creator_id": "carol",
+      "details": {
+        "ai_probability": 0.5056,
+        "disagreement": 0.4493,
+        "llm_source": "heuristic-fallback (no GROQ_API_KEY)",
+        "stylometry_metrics": {
+          "burstiness_ai_subscore": 0.765,
+          "informal_markers_per_sentence": 0.0,
+          "informality_ai_subscore": 1.0,
+          "mean_sentence_len": 21.5,
+          "sentence_count": 2,
+          "sentence_len_cv": 0.256,
+          "ttr_ai_subscore": 0.367,
+          "type_token_ratio": 0.86
+        }
+      },
+      "event_type": "classification",
+      "id": 3,
+      "llm_score": 0.35,
+      "status": "classified",
+      "style_score": 0.7993,
+      "timestamp": "2026-07-01T04:19:46.566+00:00"
+    },
+    {
+      "appeal_reasoning": null,
+      "attribution": "likely_human",
+      "confidence": 0.8194,
+      "content_id": "a7ef2a12-8182-4ccc-a8ce-678e5468634f",
+      "creator_id": "bob",
+      "details": {
+        "ai_probability": 0.1806,
+        "disagreement": 0.107,
+        "llm_source": "heuristic-fallback (no GROQ_API_KEY)",
+        "stylometry_metrics": {
+          "burstiness_ai_subscore": 0.0,
+          "informal_markers_per_sentence": 1.25,
+          "informality_ai_subscore": 0.167,
+          "mean_sentence_len": 7.5,
+          "sentence_count": 4,
+          "sentence_len_cv": 0.629,
+          "ttr_ai_subscore": 0.175,
+          "type_token_ratio": 0.933
+        }
+      },
+      "event_type": "classification",
+      "id": 2,
+      "llm_score": 0.2,
+      "status": "classified",
+      "style_score": 0.093,
+      "timestamp": "2026-07-01T04:19:46.456+00:00"
+    },
+    {
+      "appeal_reasoning": null,
+      "attribution": "likely_ai",
+      "confidence": 0.7293,
+      "content_id": "f133ffaa-ed51-447f-a53c-8cbcc7df5d87",
+      "creator_id": "alice",
+      "details": {
+        "ai_probability": 0.7293,
+        "disagreement": 0.3491,
+        "llm_source": "heuristic-fallback (no GROQ_API_KEY)",
+        "stylometry_metrics": {
+          "burstiness_ai_subscore": 0.308,
+          "informal_markers_per_sentence": 0.0,
+          "informality_ai_subscore": 1.0,
+          "mean_sentence_len": 10.67,
+          "sentence_count": 3,
+          "sentence_len_cv": 0.461,
+          "ttr_ai_subscore": 0.082,
+          "type_token_ratio": 0.969
+        }
+      },
+      "event_type": "classification",
+      "id": 1,
+      "llm_score": 0.9,
+      "status": "classified",
+      "style_score": 0.5509,
+      "timestamp": "2026-07-01T04:19:46.146+00:00"
+    }
+  ]
+}
